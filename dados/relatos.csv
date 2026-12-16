@@ -1,0 +1,40 @@
+id_relato,autor,data_hora,estrelas,local,tag,comentario,hora,faixa_horaria
+001,Ana Clara M.,14/11/2026 às 19:40,2,Bar Central,Fila,Fiquei mais de 40 minutos na fila do bar central e desisti. Perdi o começo do show principal por causa disso.,19h40,18h - 20h
+002,Rafael S.,14/11/2026 às 20:15,2,Praça de Alimentação,Estoque,Às 20h já não tinha mais arroz de cuxá nem torta de camarão. Só sobrou batata frita.,20h15,20h - 22h
+003,Juliana P.,14/11/2026 às 21:05,1,Bar Lagoa,Pagamento,A maquininha não passava cartão de jeito nenhum. Disseram que era o sistema caindo. Fui embora sem comprar.,21h05,20h - 22h
+005,Larissa F.,14/11/2026 às 21:30,2,Bar Central,Estoque,"Acabou a Guaraná Jesus no bar central antes das 22h. Em São Luís, isso é inaceitável!",21h30,20h - 22h
+006,Pedro H.,14/11/2026 às 20:50,2,Praça de Alimentação,Fila,A fila do caixa da praça de alimentação dava volta. Muita gente saindo da fila sem comprar.,20h50,20h - 22h
+007,Camila R.,14/11/2026 às 22:10,1,Bar Lagoa,Pagamento,"O Pix não confirmava, tentei três vezes. O atendente pediu dinheiro, mas ninguém anda com dinheiro hoje.",22h10,22h - 00h
+008,Thiago L.,14/11/2026 às 19:10,3,Bar Central,Fila,Só havia dois caixas abertos para um bar daquele tamanho. A fila andava muito devagar.,19h10,18h - 20h
+009,Beatriz C.,14/11/2026 às 23:00,2,Praça de Alimentação,Estoque,Depois das 23h quase todas as barracas estavam com o cardápio pela metade. Faltou comida.,23h00,22h - 00h
+010,Lucas A.,14/11/2026 às 21:45,1,Bar Palco Principal,Pagamento,Paguei e a cobrança veio duplicada no cartão. Ainda não fui reembolsado.,21h45,20h - 22h
+012,Gabriel N.,14/11/2026 às 20:30,2,Bar Palco Principal,Fila,Desisti da cerveja porque a fila não andava e o show ia começar. Muita gente fez o mesmo.,20h30,20h - 22h
+013,Isabela T.,14/11/2026 às 22:40,2,Bar Central,Estoque,"Sem gelo! Bebida quente no calor de São Luís, ninguém merece. Acabou cedo demais.",22h40,22h - 00h
+014,Diego M.,14/11/2026 às 21:15,1,Praça de Alimentação,Pagamento,Sistema das fichas ficou fora do ar uns 30 minutos no pico. Ninguém conseguia comprar nada.,21h15,20h - 22h
+015,Patrícia G.,14/11/2026 às 19:55,3,Bar Lagoa,Fila,"Fila grande, mas pelo menos tinha um ventilador. Mesmo assim, demorei 25 minutos.",19h55,18h - 20h
+017,Aline D.,14/11/2026 às 22:20,2,Bar Palco Principal,Estoque,"Pedi caipirinha de cajá, disseram que acabou a fruta. Pedi a de limão, também tinha acabado.",22h20,22h - 00h
+018,Rodrigo E.,14/11/2026 às 20:05,2,Bar Central,Pagamento,A pulseira cashless não lia direito. Tive que encostar várias vezes e a fila travava atrás de mim.,20h05,20h - 22h
+019,Mariana B.,14/11/2026 às 21:50,1,Praça de Alimentação,Fila,Uma hora na fila para pegar um sanduíche. Comprei a ficha e depois ainda tinha outra fila para retirar.,21h50,20h - 22h
+021,Letícia Q.,15/11/2026 às 19:30,2,Bar Central,Fila,No segundo dia a fila continuou enorme. Esperava que tivessem aberto mais caixas.,19h30,18h - 20h
+022,Eduardo W.,15/11/2026 às 20:40,1,Bar Palco Principal,Pagamento,A internet das maquininhas caiu na hora do headliner. Ficamos todos parados esperando voltar.,20h40,20h - 22h
+023,Sabrina Y.,15/11/2026 às 21:10,2,Praça de Alimentação,Estoque,Acabou o peixe frito e o caranguejo antes das 21h. As barracas mais procuradas ficaram vazias.,21h10,20h - 22h
+025,Natália U.,15/11/2026 às 22:00,2,Bar Central,Estoque,"Bar com cerveja, mas sem copos! Tiveram que esperar chegar reposição. Que desorganização.",22h00,22h - 00h
+026,Henrique I.,15/11/2026 às 20:20,2,Bar Lagoa,Fila,Vi pelo menos umas 15 pessoas saindo da fila na minha frente. Muita venda perdida ali.,20h20,20h - 22h
+027,Carolina X.,15/11/2026 às 21:35,1,Praça de Alimentação,Pagamento,Recarguei a pulseira e o saldo não apareceu. No caixa disseram que o sistema estava com atraso.,21h35,20h - 22h
+028,Gustavo R.,15/11/2026 às 19:00,3,Bar Palco Principal,Fila,"Às 19h estava tranquilo, mas meia hora depois virou caos. Faltou planejamento para o pico.",19h00,18h - 20h
+029,Priscila S.,15/11/2026 às 22:50,2,Bar Central,Pagamento,Só aceitavam crédito em um caixa. Débito e Pix não funcionavam nos outros.,22h50,22h - 00h
+031,Renata L.,15/11/2026 às 21:20,1,Bar Lagoa,Estoque,Água mineral esgotada no bar da lagoa! Tive que atravessar o festival para achar água.,21h20,20h - 22h
+032,Matheus P.,15/11/2026 às 20:00,2,Praça de Alimentação,Fila,"Queria provar a culinária maranhense, mas a fila de 50 minutos me fez desistir. Uma pena.",20h00,20h - 22h
+033,Daniela H.,15/11/2026 às 22:30,1,Bar Palco Principal,Pagamento,Tentei pagar por aproximação e deu erro em todas as tentativas. O atendente disse que a máquina estava sem sinal.,22h30,22h - 00h
+034,Igor C.,15/11/2026 às 23:15,2,Bar Central,Estoque,Perto do final só tinha refrigerante. Cerveja e drinks esgotados.,23h15,22h - 00h
+035,Vanessa M.,15/11/2026 às 19:45,2,Bar Lagoa,Fila,Fila única para comprar e retirar a bebida. Isso dobrou o tempo de espera.,19h45,18h - 20h
+037,Tatiane A.,15/11/2026 às 21:00,1,Praça de Alimentação,Pagamento,Fiquei 20 minutos na fila e quando cheguei no caixa o sistema caiu. Desisti e fui embora com fome.,21h00,20h - 22h
+038,Caio G.,15/11/2026 às 20:35,2,Bar Palco Principal,Estoque,Os drinks com tiquira que estavam no cardápio nunca estiveram disponíveis. Propaganda enganosa.,20h35,20h - 22h
+039,Elaine V.,15/11/2026 às 22:15,2,Bar Central,Fila,"Os atendentes pareciam perdidos, sem treinamento. A fila não andava por causa disso.",22h15,22h - 00h
+041,Bianca E.,15/11/2026 às 21:40,2,Bar Lagoa,Pagamento,"Paguei via Pix, o dinheiro saiu da minha conta, mas o caixa não confirmou e não me entregaram a bebida.",21h40,20h - 22h
+042,Samuel O.,15/11/2026 às 20:10,2,Praça de Alimentação,Estoque,Várias barracas fecharam mais cedo por falta de produto. A praça ficou com poucas opções no pico.,20h10,20h - 22h
+043,Jéssica T.,15/11/2026 às 19:20,3,Bar Central,Fila,Comprei logo quando cheguei para evitar fila. Quem deixou para depois sofreu muito.,19h20,18h - 20h
+044,Wesley D.,15/11/2026 às 22:05,1,Bar Palco Principal,Pagamento,"O terminal de recarga da pulseira estava desligado. Sem saldo, não consegui comprar nada no resto da noite.",22h05,22h - 00h
+046,Luana C.,14/11/2026 às 20:25,2,Bar Palco Principal,Fila,"Esperei 35 minutos para comprar água. Quando o show começou, saí da fila sem comprar, assim como outras pessoas perto de mim.",20h25,20h - 22h
+047,Davi S.,14/11/2026 às 21:10,2,Praça de Alimentação,Estoque,Cheguei no horário do jantar e duas barracas já estavam sem camarão e sem arroz de cuxá. Acabei não comprando comida porque as opções que queria tinham acabado.,21h10,20h - 22h
+048,Cecília A.,15/11/2026 às 20:55,1,Bar Central,Pagamento,"O cartão e o Pix não funcionavam no caixa durante o show principal. Depois de várias tentativas, deixei as bebidas no balcão e voltei para o palco.",20h55,20h - 22h
