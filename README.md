@@ -15,9 +15,10 @@ O objetivo é realizar o tratamento e a análise dos dados de vendas e relatos d
 | Juliana Cristina Silva da Cruz (AUSENTE) | Ciência de Dados |
 | Lannara Maria Costa Mendes Silva | Ciência de Dados |
 
-## Ferramenta utilizada
+## Ferramentas utilizadas
 
 - Python
+- Google Planilhas
 
 ## Planilha do squad
 
